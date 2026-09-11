@@ -1,7 +1,3 @@
-// UserManager.java
-// Stores the users. Notice it only ever mentions User - never Admin,
-// Teacher or Student. That is the point: it depends on the abstraction.
-
 import java.util.ArrayList;
 
 public class UserManager {

@@ -1,7 +1,3 @@
-// Main.java
-// This file is COMPLETE. You do not need to change anything here.
-// It is the menu that tests the classes you are going to finish.
-// It will not compile until TODO 1 to TODO 12 are done - that is normal.
 import java.util.Scanner;
 public class Main {
     private static Scanner input = new Scanner(System.in);

@@ -1,6 +1,3 @@
-// Teacher.java
-// A CHILD of User with one extra field of its own.
-
 public class Teacher extends User {
 
     private String department;

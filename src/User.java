@@ -1,7 +1,3 @@
-// User.java
-// The ABSTRACTION. This class holds everything that is true of EVERY user.
-// It is never created directly - you can never write new User(...)
-
 public abstract class User implements Exportable {
 
     private final int id;
